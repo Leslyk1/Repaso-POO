@@ -1,0 +1,14 @@
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\bin\Debug\net8.0\Repaso POO.exe
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\bin\Debug\net8.0\Repaso POO.deps.json
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\bin\Debug\net8.0\Repaso POO.runtimeconfig.json
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\bin\Debug\net8.0\Repaso POO.dll
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\bin\Debug\net8.0\Repaso POO.pdb
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.AssemblyInfoInputs.cache
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.AssemblyInfo.cs
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.csproj.CoreCompileInputs.cache
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.dll
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\refint\Repaso POO.dll
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.pdb
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\Repaso POO.genruntimeconfig.cache
+C:\Users\lesly\Desktop\Visual code Quinto Semestre\Repaso POO\obj\Debug\net8.0\ref\Repaso POO.dll
